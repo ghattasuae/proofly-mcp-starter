@@ -1,0 +1,20 @@
+{
+  "name": "proofly-mcp-starter",
+  "version": "0.1.0",
+  "description": "Minimal MCP server starter — same pattern as Proofly's 112-tool production MCP",
+  "type": "module",
+  "bin": {
+    "proofly-mcp-starter": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT"
+}
